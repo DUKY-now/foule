@@ -1,0 +1,84 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	max-width: 860px;
+	margin: 0 auto;
+	padding: 48px 28px;
+	color: #25291f;
+	background: #e8e5d8;
+	font-family: "Trebuchet MS", Verdana, sans-serif;
+	line-height: 1.7;
+}
+
+h1 {
+	margin: 0 0 24px;
+	padding-bottom: 14px;
+	color: #3e4d32;
+	border-bottom: 4px solid #c69b35;
+	font-size: 2.25rem;
+	line-height: 1.2;
+	text-align: center;
+}
+
+img {
+	display: block;
+	width: min(100%, 560px);
+	height: auto;
+	margin: 0 auto 36px;
+	background: #fff;
+}
+
+.jeu {
+	width: min(100%, 220px);
+	height: auto;
+	margin: 8px 0 24px 24px;
+}
+
+#afficher-photos {
+	margin: 0 8px 16px 24px;
+	accent-color: #3e4d32;
+}
+
+#afficher-photos + label {
+	font-weight: 600;
+	cursor: pointer;
+}
+
+#afficher-photos:not(:checked) ~ .jeu {
+	display: none;
+}
+
+h3 {
+	margin: 0 0 12px;
+	color: #3e4d32;
+	font-size: 1.35rem;
+}
+
+p {
+	margin: 18px 0 10px;
+}
+
+li {
+	margin-left: 24px;
+	padding-left: 4px;
+}
+
+li::marker {
+	color: #a8791d;
+}
+
+@media (max-width: 600px) {
+	body {
+		padding: 28px 18px;
+	}
+
+	h1 {
+		font-size: 1.8rem;
+	}
+
+	h3 {
+		font-size: 1.2rem;
+	}
+}
