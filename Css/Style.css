@@ -39,7 +39,7 @@ img {
 .série {
 	width: min(100%, 220px);
 	height: auto;
-	margin: 8px 0 24px 24px;
+	margin: Center;
 }
 
 #afficher-photos {
